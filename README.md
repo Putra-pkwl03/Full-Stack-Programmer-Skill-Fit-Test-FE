@@ -45,7 +45,7 @@ Pastikan **Backend Laravel** Anda sudah berjalan sebelum menjalankan aplikasi in
 
 ### 1. Clone & Masuk ke Direktori
 ```bash
-git clone https://github.com/username/frontend-repo-name.git
+git clone https://github.com/Putra-pkwl03/Full-Stack-Programmer-Skill-Fit-Test-FE.git
 cd frontend-repo-name
 ```
 
