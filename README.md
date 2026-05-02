@@ -83,7 +83,7 @@ export default defineConfig({
 
 ## Dokumentasi Fitur (Screenshots)
 
-Berikut adalah hasil implementasi fitur berdasarkan kriteria studi kasus:
+Berikut adalah hasil implementasi fitur berdasarkan kriteria studi kasus: Tampilan aplikasi sudah sepenuhnya responsif dan mobile-friendly untuk berbagai ukuran layar.
 
 ### 1. Dashboard & Statistik Utama
 Menampilkan ringkasan jumlah rumah dihuni vs kosong serta saldo kas saat ini.
