@@ -1,7 +1,7 @@
 
 ---
 
-> ## Full-Stack Programmer Skill Fit Test - Interface Manajemen Iuran Perumahan Elite.
+## Full-Stack Programmer Skill Fit Test - Interface Manajemen Iuran Perumahan Elite.
 
 Aplikasi Frontend ini berfungsi sebagai dashboard administratif bagi Ketua RT untuk mengelola data warga, rumah, dan transaksi keuangan secara real-time. Dibangun dengan fokus pada kecepatan performa dan antarmuka yang intuitif.
 
